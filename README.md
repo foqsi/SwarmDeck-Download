@@ -14,7 +14,8 @@ and play what it built.
 - **Play** starts what an agent built. Pin, rate and label your projects, and add notes.
 - **Ask Claude** answers quick questions, apart from your projects.
 - Import, pull, push and publish projects on GitHub.
-- Shortcuts for nearly everything, and five color themes.
+- Choose a model and an effort level for every agent. Point at one to read what it is for.
+- Shortcuts for nearly everything, five color themes, and a zoom: Ctrl and + or - makes everything bigger or smaller.
 
 ## What it looks like
 The agents in these pictures are made up. Start SwarmDeck with `--demo` to see them yourself.
