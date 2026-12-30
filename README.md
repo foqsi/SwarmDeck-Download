@@ -5,6 +5,8 @@ and play what it built.
 
 **[Download the newest SwarmDeck.exe](https://github.com/foqsi/SwarmDeck-Download/releases/latest)**
 
+![The dashboard: eight agents as cards. Three wait for an answer, two are working, and one each is done, paused and stopped by an error](pictures/dashboard.png)
+
 ## What it does
 - Every agent is a card with its status, progress and last reply. There is also a table, search, sorting and an activity log.
 - Start, pause, resume and message many agents, and answer their questions in one place.
@@ -13,6 +15,21 @@ and play what it built.
 - **Ask Claude** answers quick questions, apart from your projects.
 - Import, pull, push and publish projects on GitHub.
 - Shortcuts for nearly everything, and five color themes.
+
+## What it looks like
+The agents in these pictures are made up. Start SwarmDeck with `--demo` to see them yourself.
+
+**Answer an agent.** Amber cards wait for you. Click one to read the conversation and choose an answer.
+
+![An open agent asks which art style its game should use, with three suggestions to choose from](pictures/question.png)
+
+**See many at once.** The table shows every agent on one line, here in Daylight, one of the five color themes.
+
+![Every agent on one line in a light color theme, with status, progress, permissions, model and GitHub buttons](pictures/table.png)
+
+**Find your way.** The window at the first start shows what the cards and their colors mean.
+
+![The welcome window explains the five states of a card next to an example](pictures/welcome.png)
 
 ## What you need
 - Windows 10 or 11 (64-bit)
