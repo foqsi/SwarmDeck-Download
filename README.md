@@ -1,62 +1,144 @@
 # SwarmDeck
 
-A fast Windows dashboard for running many Claude Code agents at once. Start an agent, watch its progress, answer its questions, change what it does,
-and play what it built.
-
-**[Download the newest SwarmDeck.exe](https://github.com/foqsi/SwarmDeck-Download/releases/latest)**
+**A Windows program that runs many Claude agents at once, and shows you on one screen what each of them is doing.**
 
 ![The dashboard: eight agents as cards. Three wait for an answer, two are working, and one each is done, paused and stopped by an error](pictures/dashboard.png)
 
-## What it does
-- Every agent is a card with its status, progress and last reply. There is also a table, search, sorting and an activity log.
-- Start, pause, resume and message many agents, and answer their questions in one place.
-- Choose what agents may do: ask first, allow all commands, allow the web, or work alone at night.
-- **Play** starts what an agent built. Pin, rate and label your projects, and add notes.
-- **Ask Claude** answers quick questions, apart from your projects.
-- Import, pull, push and publish projects on GitHub.
-- Choose a model and an effort level for every agent. Point at one to read what it is for.
-- Shortcuts for nearly everything, five color themes, and a zoom: Ctrl and + or - makes everything bigger or smaller.
+**[Download the newest SwarmDeck.exe](https://github.com/foqsi/SwarmDeck-Download/releases/latest)** · [Set it up](#set-it-up) · [What it can do](#what-it-can-do) · [The guide](GUIDE.md) · [Help](#if-something-doesnt-work)
 
-## What it looks like
-The agents in these pictures are made up. Start SwarmDeck with `--demo` to see them yourself.
+## What is it?
+An **agent** is Claude working on a project on your PC. You say what you want, such as "a small puzzle game about lighthouses" or "a website for my band", and it
+writes the files, runs them, tests them and tells you when it's done. That is what Claude Code does.
 
-**Answer an agent.** Amber cards wait for you. Click one to read the conversation and choose an answer.
+One agent is easy to follow. With five or ten you lose track: which one is done, which one waits for an answer? SwarmDeck puts them all on one screen:
+
+- Every agent is a **card**. Green means it's working, amber means it needs you, red means something went wrong.
+- You answer questions, send messages, and pause or continue agents without searching for windows.
+- When something is finished, you press **Play** and try it.
+
+SwarmDeck needs no account of its own. The agents work with your own Claude plan.
+
+## Set it up
+**You need** Windows 10 or 11 (64-bit) and a Claude plan that includes Claude Code, such as Pro or Max. The free plan isn't enough.
+
+**1. Open SwarmDeck.**
+[Download SwarmDeck.exe](https://github.com/foqsi/SwarmDeck-Download/releases/latest), move it to a place where it can stay, such as a folder in your Documents, and
+double-click it. There is nothing to install. If Windows shows a blue warning, see [If Windows warns you](#if-windows-warns-you).
+
+**2. Look at "Your PC".**
+A welcome window opens. Press **NEXT** once: this page shows what your PC has and what is missing.
+
+![The page Your PC of the welcome window: Claude Code, Git and Node.js are ready, the Claude account has a button to sign in, and the GitHub CLI is optional](pictures/setup.png)
+
+**3. Get what is missing.** **GET IT** opens the right download page.
+
+| | What for | Do you need it? |
+|---|---|---|
+| **Claude Code** | it runs the agents | yes |
+| **Git** | keeps the history of your projects, so nothing gets lost | recommended |
+| **Node.js** (LTS) | agents build games, apps and websites with it | recommended |
+| **GitHub CLI** | puts projects on GitHub | only if you want that |
+
+There are two ways to get Claude Code. Choose one:
+- **You use VS Code:** install the extension named **Claude Code** by Anthropic. This is where **GET IT** leads.
+- **You don't:** press the Windows key, type `PowerShell`, open it, paste this line and press Enter: `irm https://claude.ai/install.ps1 | iex`
+
+Then press **CHECK AGAIN**. After installing Git, Node.js or the GitHub CLI, close SwarmDeck and open it again, so that your agents find them too.
+**Help > Getting started** brings the window back.
+
+**4. Sign in.** Press **SIGN IN** next to **Your Claude account**. A window opens and leads you to your browser. When "Your Claude account" says **READY**, agents can work.
+
+**5. Decide what agents may do.** The page **PERMISSIONS** asks this. If you're not sure, leave it as it is: agents then ask before most commands. You can change it at any
+time, for each agent.
+
+**6. Start your first agent.**
+Press **New agent** (Ctrl+N), write what it should make, and press **Start agent**. The more you say, the better.
+
+![The window for a new agent, with a task, a name, permissions, model, effort and label](pictures/newagent.png)
+
+- Its card turns **green**: it's working. Click the card to read along or to write to it.
+- **Amber**: it has a question or wants permission. Answer on the card.
+- When it's done, press **PLAY**. To change something, click the card and tell it.
+
+That's all. To look around first without using your plan, press the Windows key and R, and enter the path of the file with `--demo` after it, for example
+`"C:\Users\you\Documents\SwarmDeck\SwarmDeck.exe" --demo`. It shows made-up agents, like the ones in these pictures.
+
+## What it can do
+**Follow many agents**
+- Cards or a table, search, sorting, labels, pins, ratings, notes, and a log of what everybody did.
+- A tree of all your files, and the conversation of every agent with links you can click.
+- A flash or a sound when an agent needs you.
+- The limits of your Claude plan at the top.
+
+**Stay in control**
+- Choose for each agent what it may do: ask first, ask before everything, plan first, or run all commands.
+- Choose a model and how hard it thinks. Point at one to read what it is for.
+- **Slots** decide how many work at the same time. **Night mode** lets them work alone until a time you choose. **Cool mode** keeps your PC cooler.
+
+**More than a list**
+- **Play** starts what an agent built.
+- **Ask Claude** (Ctrl+Q) is a chat for quick questions, apart from your projects.
+- **Claude app**: go on with the same conversation on your phone or at claude.ai.
+- **GitHub**: import a project, and pull, push or publish with a button.
+- Shortcuts for nearly everything (F1), five color themes, and a zoom (Ctrl and + or -).
+
+**An agent asks something.** Click its amber card to read the conversation, and choose an answer.
 
 ![An open agent asks which art style its game should use, with three suggestions to choose from](pictures/question.png)
 
-**See many at once.** The table shows every agent on one line, here in Daylight, one of the five color themes.
+**Many at once.** The table shows every agent on one line, here in Daylight, one of the five color themes.
 
 ![Every agent on one line in a light color theme, with status, progress, permissions, model and GitHub buttons](pictures/table.png)
 
-**Find your way.** The window at the first start shows what the cards and their colors mean.
+**What the colors mean.** The welcome window shows it with an example.
 
 ![The welcome window explains the five states of a card next to an example](pictures/welcome.png)
 
-## What you need
-- Windows 10 or 11 (64-bit)
-- Claude Code with your own Claude account: install the "Claude Code" extension in VS Code
-- [Git](https://git-scm.com/download/win) and [Node.js](https://nodejs.org), which agents use to build things
-- Optional: the [GitHub CLI](https://cli.github.com), to put projects on GitHub
+**[The guide](GUIDE.md)** explains every button, menu and shortcut, and answers "How do I...?" questions. You can also
+[let an agent explain SwarmDeck to you](GUIDE.md#let-an-agent-explain-swarmdeck).
 
-A window at the first start shows what is ready on your PC, and helps you sign in to Claude.
-
-## Start
-1. Download `SwarmDeck.exe`, put it where you want to keep it, and open it. There is nothing to install.
-2. Choose **File > New agent** (Ctrl+N), describe what it should make, and start it.
-3. When its card turns amber, it needs an answer from you. When it is done, press **Play**.
-
-Projects go into `SwarmDeck Agents` in your Documents, each in its own folder. Your settings and the list of agents are in `%LOCALAPPDATA%\SwarmDeck`.
-To look around without using your plan, start it with `--demo`.
-
-Agents work in their own folder and are told to stay there, but commands you allow can reach other folders too. Allow all commands only if you accept that.
+## Good to know
+- **Your plan:** several agents use it up faster than one. When a limit is reached, agents wait and go on by themselves. A smaller model, lower effort or fewer slots use less.
+- **Your files:** agents work in their own folder and are told to stay there, but a command you allow can reach other folders too. Allow all commands only if you accept that.
+- **Your projects** are in `SwarmDeck Agents` in your Documents, each in its own folder. The list of agents and your settings are in `%LOCALAPPDATA%\SwarmDeck`.
+- **Closing SwarmDeck** pauses the agents. When you open it again, choose **Agents > Resume all**.
+- **What SwarmDeck sends:** it asks GitHub once a day whether there is a newer version, and nothing about you or your projects goes along. You can switch that off. Your agents talk
+  to Claude through Claude Code, with your account.
 
 ## Updates
-SwarmDeck shows **VERSION ... IS OUT** at the top when there is a newer one. It never changes itself: download the new file, close SwarmDeck, and replace
-the old file. Your agents, projects and settings stay. Version 1.1 and older don't check yet.
+When there is a newer version, SwarmDeck shows **VERSION ... IS OUT** at the top. It never changes itself:
+
+1. Click the sign, then **DOWNLOAD**.
+2. Close SwarmDeck. Agents that are working are paused.
+3. Replace the old `SwarmDeck.exe` with the new one and open it. Then choose **Agents > Resume all**.
+
+Your agents, projects and settings stay.
 
 ## If Windows warns you
-The program isn't signed, so Windows may show "Windows protected your PC". If you trust where it came from, choose **More info**, then **Run anyway**.
-If Windows Security blocks it as a virus, leave your protection on. Every release lists the SHA-256 of its file, so you can check that yours is the same:
-`Get-FileHash .\SwarmDeck.exe` in PowerShell.
+The program isn't signed with a paid certificate, so Windows doesn't know who made it.
 
+- **"Windows protected your PC"**: if you trust where the file came from, choose **More info**, then **Run anyway**.
+- **Windows Security removes it as a virus**: leave your protection on, and ask the person you got the link from. Every release lists the SHA-256 of its file, so you can check
+  that yours is the same: `Get-FileHash .\SwarmDeck.exe` in PowerShell.
+
+## If something doesn't work
+**Starting**
+- **Something is missing, but what?** Look at **Help > Getting started > YOUR PC**.
+- **"Claude Code was not found"**: get Claude Code (step 3 above), then close SwarmDeck and open it again.
+- **"Not logged in"**: press **SIGN IN** in **Help > Getting started > YOUR PC**, then send the agent a message to go on.
+- **Opening SwarmDeck again only shows the window you already have**: that's intended.
+
+**Agents**
+- **An agent does nothing**: read the line at the top of its card. *Waiting for a free slot* means that enough others are working. *Waiting for your plan limit to reset* goes on
+  by itself. An amber card waits for you.
+- **There is no PLAY button**: there is nothing to start yet. Ask the agent: "Make a Play.cmd that starts it."
+- **It asks for permission all the time**: click **COMMANDS** on its card. The guide says what each choice allows.
+- **The limits at the top show "--"**: they are known once an agent has worked.
+
+**GitHub and folders**
+- **"Git isn't installed"** or **"This needs the GitHub CLI"**: install it (step 3 above), then open SwarmDeck again.
+- **PULL is gray**: pause the agent first. **The button with the arrow is gray**: nothing has been pushed to GitHub yet.
+- **"Not everything could be moved"**: another program uses that project's folder. Close it, then press **TRY AGAIN**.
+
+---
 SwarmDeck is an independent project. It isn't made or supported by Anthropic. [Licenses](LICENSES.txt) of the software inside it.
