@@ -4,7 +4,7 @@
 
 ![The dashboard: eight agents as cards. Three wait for an answer, two are working, and one each is done, paused and stopped by an error](pictures/dashboard.png)
 
-**[Download the newest SwarmDeck.exe](https://github.com/foqsi/SwarmDeck-Download/releases/latest)** · [Set it up](#set-it-up) · [What it can do](#what-it-can-do) · [The guide](GUIDE.md) · [Help](#if-something-doesnt-work)
+**[Download the newest SwarmDeck.exe](https://github.com/foqsi/SwarmDeck-Download/releases/latest)** · [Set it up](#set-it-up) · [What it can do](#what-it-can-do) · [The guide](GUIDE.md) · [Help](#if-something-doesnt-work) · [Privacy](PRIVACY.md)
 
 ## What is it?
 An **agent** is Claude working on a project on your PC. You say what you want, such as "a small puzzle game about lighthouses" or "a website for my band", and it
@@ -111,7 +111,7 @@ That's all. To look around first without using your plan, press the Windows key 
 - **Your projects** are in `SwarmDeck Agents` in your Documents, each in its own folder. The list of agents and your settings are in `%LOCALAPPDATA%\SwarmDeck`.
 - **Closing SwarmDeck** pauses the agents. When you open it again, choose **Agents > Resume all**.
 - **What SwarmDeck sends:** it asks GitHub once a day whether there is a newer version, and nothing about you or your projects goes along. You can switch that off. Your agents talk
-  to Claude through Claude Code, with your account.
+  to Claude through Claude Code, with your account. [Privacy](PRIVACY.md) says it in full.
 
 ## Updates
 When there is a newer version, SwarmDeck shows **VERSION ... IS OUT** at the top. It never changes itself:
@@ -130,6 +130,8 @@ The program isn't signed with a paid certificate, so Windows doesn't know who ma
   that yours is the same: `Get-FileHash .\SwarmDeck.exe` in PowerShell.
 
 ## If something doesn't work
+Not in this list? [Ask here](https://github.com/foqsi/SwarmDeck-Download/issues/new/choose). You need a GitHub account, and everybody can read it. This is also the place to report a bad AI answer.
+
 **Starting**
 - **Something is missing, but what?** Look at **Help > Getting started > YOUR PC**.
 - **"Claude Code was not found"**: get Claude Code (step 3 above), then close SwarmDeck and open it again.
@@ -151,4 +153,4 @@ The program isn't signed with a paid certificate, so Windows doesn't know who ma
 - **"Not everything could be moved"**: another program uses that project's folder. Close it, then press **TRY AGAIN**.
 
 ---
-SwarmDeck is an independent project. It isn't made or supported by Anthropic. [Licenses](LICENSES.txt) of the software inside it.
+SwarmDeck is made by Tred Tech. It is an independent project and isn't made or supported by Anthropic. [Licenses](LICENSES.txt) of the software inside it.

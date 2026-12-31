@@ -1,0 +1,33 @@
+name: Report an AI answer
+description: An agent in SwarmDeck wrote something harmful, offensive or illegal
+title: "Report: "
+labels: ["report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This page is public.** Leave out names, passwords and everything private.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is wrong with the answer?
+      options:
+        - It is hateful or offensive
+        - It is sexual
+        - It encourages violence or self-harm
+        - It helps with something illegal or dangerous
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What did the agent write, and what had you asked for?
+      description: In your own words, or paste the answer if it may be public.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Your version of SwarmDeck
+      description: Point at the last line of the Help menu to see it.

@@ -1,0 +1,18 @@
+name: Question or problem
+description: Something doesn't work, or you want to know something
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This page is public.** Leave out names, passwords and everything private.
+  - type: textarea
+    id: what
+    attributes:
+      label: What do you want to know, or what went wrong?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Your version of SwarmDeck
+      description: Point at the last line of the Help menu to see it.
