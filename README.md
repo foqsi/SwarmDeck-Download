@@ -48,13 +48,18 @@ Then press **CHECK AGAIN**. After installing Git, Node.js or the GitHub CLI, clo
 
 **4. Sign in.** Press **SIGN IN** next to **Your Claude account**. A window opens and leads you to your browser. When "Your Claude account" says **READY**, agents can work.
 
-**5. Decide what agents may do.** The page **PERMISSIONS** asks this. If you're not sure, leave it as it is: agents then ask before most commands. You can change it at any
-time, for each agent.
+**5. Decide when agents ask you.** The page **PERMISSIONS** has two choices, and neither changes the other:
+- **COMMANDS** is what an agent may do without asking.
+- **QUESTIONS** is who decides when something is unclear: you or the agent.
+
+![The page Permissions of the welcome window: on the left what agents may do without asking, on the right who decides when something is unclear](pictures/permissions.png)
+
+If you're not sure, leave it as it is: agents then ask before most commands, and when something is unclear. You can change both at any time, for each agent.
 
 **6. Start your first agent.**
 Press **New agent** (Ctrl+N), write what it should make, and press **Start agent**. The more you say, the better.
 
-![The window for a new agent, with a task, a name, permissions, model, effort and label](pictures/newagent.png)
+![The window for a new agent, with a task, a name, and choices for commands, questions, model, effort and label](pictures/newagent.png)
 
 - Its card turns **green**: it's working. Click the card to read along or to write to it.
 - **Amber**: it has a question or wants permission. Answer on the card.
@@ -71,8 +76,11 @@ That's all. To look around first without using your plan, press the Windows key 
 - The limits of your Claude plan at the top.
 
 **Stay in control**
-- Choose for each agent what it may do: ask first, ask before everything, plan first, or run all commands.
-- Choose a model and how hard it thinks. Point at one to read what it is for.
+- Every agent has four buttons, on its card, in the table and when you open it:
+  - **COMMANDS**: it asks before commands, asks before everything, or runs all commands.
+  - **QUESTIONS**: it asks you, decides itself, or shows you a plan first.
+  - **MODEL** and **EFFORT**: which Claude works, and how hard it thinks. Point at one to read what it is for.
+- Let an agent run all commands and still answer its questions yourself. Or let it decide everything.
 - **Slots** decide how many work at the same time. **Night mode** lets them work alone until a time you choose. **Cool mode** keeps your PC cooler.
 
 **More than a list**
@@ -82,13 +90,13 @@ That's all. To look around first without using your plan, press the Windows key 
 - **GitHub**: import a project, and pull, push or publish with a button.
 - Shortcuts for nearly everything (F1), five color themes, and a zoom (Ctrl and + or -).
 
-**An agent asks something.** Click its amber card to read the conversation, and choose an answer.
+**An agent asks something.** Click its amber card to read the conversation, and choose an answer. **Let it decide** leaves this one to the agent, **Always let it decide** all of them.
 
 ![An open agent asks which art style its game should use, with three suggestions to choose from](pictures/question.png)
 
 **Many at once.** The table shows every agent on one line, here in Daylight, one of the five color themes.
 
-![Every agent on one line in a light color theme, with status, progress, permissions, model and GitHub buttons](pictures/table.png)
+![Every agent on one line in a light color theme, with status, progress, commands, questions, model, effort and GitHub buttons](pictures/table.png)
 
 **What the colors mean.** The welcome window shows it with an example.
 
@@ -132,7 +140,9 @@ The program isn't signed with a paid certificate, so Windows doesn't know who ma
 - **An agent does nothing**: read the line at the top of its card. *Waiting for a free slot* means that enough others are working. *Waiting for your plan limit to reset* goes on
   by itself. An amber card waits for you.
 - **There is no PLAY button**: there is nothing to start yet. Ask the agent: "Make a Play.cmd that starts it."
-- **It asks for permission all the time**: click **COMMANDS** on its card. The guide says what each choice allows.
+- **It asks for permission all the time**: click **COMMANDS** on its card and choose **Allow all commands**. It still asks you when something is unclear. The guide says what
+  each choice allows.
+- **It asks too many questions**, or **it never asks**: click **QUESTIONS** on its card.
 - **The limits at the top show "--"**: they are known once an agent has worked.
 
 **GitHub and folders**

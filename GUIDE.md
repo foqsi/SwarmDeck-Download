@@ -43,6 +43,9 @@ Capital letters may differ on screen.
 | pause or continue everything | **Agents > Pause all** (Ctrl+Shift+P), **Agents > Resume all** (Ctrl+Shift+R) |
 | stop the questions about commands | click **COMMANDS** on the card and choose **Allow all commands**; for everybody, **Permissions > Allow all commands** |
 | stop the questions about the web | click **COMMANDS** on the card and tick **Use the web without asking**; for everybody, **Permissions > Allow web** |
+| still be asked when something is unclear | click **QUESTIONS** on the card and choose **Ask me**. It works together with **Allow all commands** |
+| stop its questions, too | click **QUESTIONS** on the card and choose **Let it decide**; for everybody, **Permissions > Every agent decides itself** |
+| see a plan before it starts | click **QUESTIONS** on the card and choose **Plan first** |
 | take a permission back | **Permissions > Make every agent ask again**, or click **Allow web** there again |
 | let agents work at night | **Permissions > Night mode...** (Ctrl+Shift+N) |
 | use less of my plan | a smaller **MODEL** or lower **EFFORT** on the card, or fewer **Slots** in the **Agents** menu |
@@ -141,6 +144,8 @@ Drag the edge between two parts to change their width. SwarmDeck remembers its s
 | Allow all commands | Ctrl+Shift+C | every agent runs commands without asking, also ones you create later. It asks you to confirm. Click it again to take it back |
 | Make every agent ask again | | takes that back, also when only some agents have it |
 | Allow web | Ctrl+Shift+W | every agent uses the web without asking, also ones you create later. Click it again to take it back |
+| Every agent asks me | | agents ask you when something is unclear |
+| Every agent decides itself | | agents take what seems best instead of asking, also ones you create later |
 | Night mode... | Ctrl+Shift+N | agents work alone until a time you choose. While it is on, the item says until when, and a click ends it |
 
 **Help**
@@ -209,8 +214,9 @@ Click a card to open the agent. Right-click it for [its menu](#the-card-menu). F
 - **CONTEXT**: how full the memory of the conversation is. **API VALUE**: what its work would cost at API prices. **ACTIVE**: when it last did something.
   **LAST HOUR**: how busy it was.
 - **The bar** with a number such as 3/5: how much of its own checklist is done.
-- **COMMANDS, MODEL, EFFORT**: click one to change it for this agent. It counts at once, also while the agent works.
-  - COMMANDS shows ASK FIRST, ASK ALWAYS, PLAN FIRST or ALLOW ALL. See [Permissions](#permissions).
+- **COMMANDS, QUESTIONS, MODEL, EFFORT**: click one to change it for this agent. It counts at once, also while the agent works.
+  - COMMANDS is what it may do without asking: ASK FIRST, ALLOW ALL or ASK ALWAYS. See [Permissions](#permissions).
+  - QUESTIONS is who decides when something is unclear: ASK ME, IT DECIDES or PLAN FIRST. See [Permissions](#permissions).
   - MODEL is Opus, Sonnet, Haiku, Fable or Default, which leaves the choice to Claude Code. See [Models and effort](#models-and-effort).
   - EFFORT is Low, Medium, High, Very high, Max or Default. Higher thinks longer and uses more of your plan. Default is your own Claude Code setting
     and counts from the agent's next start.
@@ -228,7 +234,7 @@ A card that asks for something turns amber and shows the request instead. See [W
 
 ## The table
 **View > Table** (Ctrl+T) shows every agent on one line, with the same information and buttons as the cards:
-AGENT, LABEL, FOLDER, STATUS, DOING, LAST HOUR, PROGRESS, COMMANDS, MODEL, EFFORT, CONTEXT, API VALUE, ACTIVE, GITHUB and the buttons.
+AGENT, LABEL, FOLDER, STATUS, DOING, LAST HOUR, PROGRESS, COMMANDS, QUESTIONS, MODEL, EFFORT, CONTEXT, API VALUE, ACTIVE, GITHUB and the buttons.
 In a narrow window the less important columns are left out. A dot after the name means that you played it: green, or amber if it changed since.
 
 ## The activity log
@@ -245,7 +251,7 @@ Click a card, or press Ctrl+1 to 9, and the agent opens on the right. Alt+Down a
 - **Buttons at the top**: **PLAY** (F5); **PAUSE**, **RESUME** or **START NOW**, whichever fits (F6); **STOP** for the current task (F7);
   **MORE** for the menu (Ctrl+.); **CLOSE** (Esc).
 - Below them the status, the label, **CLAUDE APP** (see [The Claude app](#the-claude-app)), and **VIEW**, **PULL** and **PUSH** for GitHub.
-- **COMMANDS, MODEL, EFFORT** and the same numbers as on the card, then your note.
+- **COMMANDS, QUESTIONS, MODEL, EFFORT** and the same numbers as on the card, then your note.
 - **The checklist**, such as "3 of 5 done · next: ...". Click it to show or hide the whole list (Ctrl+G).
 - **The conversation.** What the agent did in between is folded into lines such as "12 steps"; click one to see the steps, and a step to see its details.
   Point at a message for **Copy**. **Jump to latest** appears when you have scrolled up (Alt+End).
@@ -276,8 +282,10 @@ The card turns amber, **NEXT REQUEST** appears at the top right, and the taskbar
 | Wants to run a command | ALLOW, DENY, ALLOW ALL | Allow, Allow all commands, Deny |
 | Wants to search the web, Wants to read a web page | ALLOW, DENY, ALWAYS, FOR ALL | Allow, Always allow, Allow for all agents, Deny |
 | Wants to edit a file, Wants to use ... | ALLOW, DENY | Allow, Always allow (not for every request), Deny |
-| Has a question | ANSWER opens the agent | choose or type an answer, then Send answer. Let it decide leaves it to the agent |
+| Has a question | ANSWER opens the agent | choose or type an answer, then Send answer. Let it decide leaves this one to the agent, Always let it decide all of them |
 | Plan ready for review | REVIEW opens the agent | Approve plan, or Keep planning |
+
+If several things wait, questions and plans come first, so you can answer them while a command still waits.
 
 - **Allow** counts for this one time. **ALLOW ALL** and **Allow all commands** let this agent run every command from now on.
 - **ALWAYS** lets this agent use the web from now on, **FOR ALL** every agent. For other requests, point at **Always allow** to read what it covers.
@@ -297,7 +305,7 @@ Right-click a card, press **...** on it, or press **MORE** in the open agent (Ct
 - **Resume**, **Start now**, **Pause** or **Put to sleep**, whichever fits, and **Stop current task**
 - **Pin to top**, **Unpin**, and for pinned agents **Move earlier** and **Move later**. You can also drag a pinned card, or its line in the table, to another
   place among the pinned ones: it lifts up and follows the mouse, the others make room, and cards it can't trade places with fade. Esc cancels. Agents that need you are above the pinned ones until you answer, then they go back to their place.
-- **Permissions**, **Model**, **Effort**: the same as on the card
+- **Commands**, **Questions**, **Model**, **Effort**: the same as on the card
 - **GitHub**: see [GitHub](#github)
 - **Claude app**: see [The Claude app](#the-claude-app)
 - **Rename**, **Open folder**
@@ -315,13 +323,13 @@ click on a name at the top opens that page, and **SKIP** (Esc) closes it.
 - **YOUR PC**: whether Claude Code, your Claude account, Git, Node.js and the GitHub CLI are ready. **GET IT** opens the download page, **SIGN IN** signs in
   to Claude, and **CHECK AGAIN** looks once more. An amber dot next to the name means that agents can't start yet.
 - **THE CARDS**: click a status to see what a card looks like then. Point at the buttons of that card to read what they do.
-- **PERMISSIONS**: what new agents may do without asking. See [Permissions](#permissions).
+- **PERMISSIONS**: when new agents ask you, about commands and about questions. See [Permissions](#permissions).
 - **START**: choose a color theme, then **New agent**, **Import a project** or **Ask Claude**. **LOOK AROUND FIRST** closes the window.
 
 **New agent** (Ctrl+N)
 - **What should it make?** is the first task. The more you say, the better.
 - **Name** is optional; without one, the first words of the task are used.
-- **Commands**, **Model**, **Effort** and **Use the web without asking** can be changed later on the card. Your choices are kept for the next agent.
+- **Commands**, **Questions**, **Model**, **Effort** and **Use the web without asking** can be changed later on the card. Your choices are kept for the next agent.
 - **Label** decides the folder. With **Game** you can tick **Make it ready for Steam**: the agent then uses Three.js, Electron and steamworks.js, and
   keeps lists of licenses and of what AI made.
 - **Folder** shows where the project goes. **Change** lets you choose another one. Two agents can't share a folder.
@@ -359,17 +367,27 @@ start on it when a slot is free.
 - Untick **Look for updates once a day** if you don't want it. SwarmDeck sends nothing about you or your projects.
 
 ## Permissions
-What an agent may do without asking. Click **COMMANDS** on its card to choose:
+Two choices for every agent, and neither changes the other. An agent can run all commands and still ask you what you want.
+
+**COMMANDS** on its card is what it may do without asking:
 
 | Choice | On the card | What it means |
 |---|---|---|
 | Ask before commands | ASK FIRST | edits files in its own folder freely, asks before most commands. This is the standard |
 | Allow all commands | ALLOW ALL | runs any command without asking, also ones that reach outside its folder |
 | Ask before everything | ASK ALWAYS | asks before every edit and most commands |
-| Plan first | PLAN FIRST | shows you a plan; nothing changes until you approve it |
 
-**Use the web without asking** is a separate choice in the same list: it covers searching the web and reading web pages.
+**QUESTIONS** on its card is who decides when something is unclear:
 
+| Choice | On the card | What it means |
+|---|---|---|
+| Ask me | ASK ME | asks you when something important is unclear, and waits for your answer. This is the standard |
+| Let it decide | IT DECIDES | doesn't stop to ask. It takes what seems best and tells you at the end |
+| Plan first | PLAN FIRST | shows you a plan and starts when you approve it. After that it is ASK ME |
+
+**Use the web without asking** is below the choices for COMMANDS: it covers searching the web and reading web pages.
+
+- An agent may also start with a plan on its own. The button then shows PLAN FIRST until you approve the plan.
 - Commands that Claude marks as dangerous, such as deleting a system folder, and edits outside the agent's folder still ask.
 - Agents are told to stay in their own folder, but an allowed command can reach others. Allow all commands only if you accept that.
 - The **Permissions** menu does the same for every agent at once.
