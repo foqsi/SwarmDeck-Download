@@ -17,7 +17,7 @@ Capital letters may differ on screen.
 - [An open agent](#an-open-agent) and [the Claude app](#the-claude-app)
 - [When an agent asks you something](#when-an-agent-asks-you-something)
 - [The card menu](#the-card-menu)
-- [The windows](#the-windows): getting started, new agent, import, Ask Claude, night mode, and more
+- [The windows](#the-windows): getting started, new agent, import, quick chat, night mode, and more
 - [Permissions](#permissions), [labels](#labels), [GitHub](#github)
 - [Keyboard shortcuts](#keyboard-shortcuts)
 - [Models and effort](#models-and-effort)
@@ -29,8 +29,9 @@ Capital letters may differ on screen.
 | I want to | Do this |
 |---|---|
 | start a project | **File > New agent...** (Ctrl+N), describe it, press **Start agent** |
+| give a game another look | choose an **Art style** in the New agent window. For a game you already have, tell its agent: "Give the game a new art style: watercolor. Keep how it plays." |
 | work on something I already have | **File > Import project...** (Ctrl+I): a GitHub link or a folder on this PC |
-| ask something that isn't about a project | **File > Ask Claude...** (Ctrl+Q) |
+| ask something that isn't about a project | **File > Quick chat...** (Ctrl+Q) |
 | see what an agent wrote | click its card; its conversation opens on the right |
 | change something in a project | click its card, write in the message field, press Enter. It also works while the agent is busy |
 | answer an agent | click the amber card, or **NEXT REQUEST** at the top right (Ctrl+J) |
@@ -63,7 +64,9 @@ Capital letters may differ on screen.
 | change colors | **View > Color theme** |
 | change a shortcut | **Edit > Keyboard shortcuts...** (F1), click one, press the new keys |
 | hear a sound when an agent needs me | **Edit > Alerts > Flash and play a sound** |
-| get a newer SwarmDeck | click **VERSION ... IS OUT** at the top, or **Help > Look for updates...** |
+| get a newer SwarmDeck | click **VERSION ... IS OUT** at the top, or **Help > Look for updates...** If you have it from the Microsoft Store, the Store does it by itself |
+| see how it works without an account | **Help > Look at the demo...**: a second window with made-up agents |
+| report an answer that is harmful or offensive | point at the answer and press **Report**, or **Help > Report an AI answer...** |
 | see the welcome window again | **Help > Getting started...** |
 | check that this PC has what agents need, or sign in to Claude | **Help > Getting started...**, then **YOUR PC** at the top of that window |
 
@@ -100,7 +103,7 @@ Drag the edge between two parts to change their width. SwarmDeck remembers its s
 |---|---|---|
 | New agent... | Ctrl+N | starts a new project |
 | Import project... | Ctrl+I | brings in a project from GitHub or from a folder on this PC, and gives it an agent |
-| Ask Claude... | Ctrl+Q | opens a chat for a quick question. It says **Ask Claude: read the answer** when there is one |
+| Quick chat... | Ctrl+Q | asks Claude a quick question. It says **Quick chat: read the answer** when there is one |
 | Close games | Ctrl+Shift+X | closes everything you started with Play. What a game hasn't saved is lost. A game in a browser tab isn't counted; close the tab yourself |
 
 **Edit**
@@ -154,17 +157,20 @@ Drag the edge between two parts to change their width. SwarmDeck remembers its s
 |---|---|---|
 | Getting started... | | opens the welcome window of the first start again |
 | Keyboard shortcuts... | F1 | the same as in the Edit menu |
-| Look for updates... | | says whether there is a newer SwarmDeck, and which version you have. When there is one, it is called **Get version ...** |
+| Look at the demo... | | opens a second window with made-up agents. You can try everything there; nothing in it is real, and it needs no Claude account |
+| Report an AI answer... | | for an answer that is harmful, offensive or illegal. See [Report an answer](#the-windows) |
+| Privacy... | | opens a page that says what SwarmDeck saves and who gets to see what |
+| Look for updates... | | says whether there is a newer SwarmDeck, and which version you have. When there is one, it is called **Get version ...** With the app from the Microsoft Store it is called **Updates...** and opens the Store |
 
 ### The signs next to the menus
 They appear only while they matter. In a narrow window the less important ones are left out.
 
 - **NEXT REQUEST (2)**, amber: agents that wait for you. Click to open the next one.
-- **CLAUDE ANSWERED** or **CLAUDE IS ANSWERING**: your chat in Ask Claude. Click to open it.
+- **CLAUDE ANSWERED** or **CLAUDE IS ANSWERING**: your quick chat. Click to open it.
 - **ALL COMMANDS ALLOWED** or **COMMANDS ALLOWED: 3**, amber: agents that run commands without asking. Click to make them ask again.
 - **NIGHT MODE UNTIL 09:00**: click to end night mode.
 - **COOL MODE 50%**: all agents together use at most that much of your processor. Click to switch it off. It is amber when the limit doesn't work on this PC.
-- **VERSION 1.3 IS OUT**: there is a newer SwarmDeck. Click to see what is new and how to get it.
+- **VERSION 1.3 IS OUT**: there is a newer SwarmDeck. Click to see what is new and how to get it. The app from the Microsoft Store doesn't show it.
 
 ## The numbers at the top
 - **NEED YOU, WORKING, QUEUED, PAUSED, ERRORS, DONE** count your agents. Click one to see only those; click it again to see all. Alt+1 to 6 does the same.
@@ -254,10 +260,10 @@ Click a card, or press Ctrl+1 to 9, and the agent opens on the right. Alt+Down a
 - **COMMANDS, QUESTIONS, MODEL, EFFORT** and the same numbers as on the card, then your note.
 - **The checklist**, such as "3 of 5 done · next: ...". Click it to show or hide the whole list (Ctrl+G).
 - **The conversation.** What the agent did in between is folded into lines such as "12 steps"; click one to see the steps, and a step to see its details.
-  Point at a message for **Copy**. **Jump to latest** appears when you have scrolled up (Alt+End).
+  Point at a message for **Copy**, and at an answer for **Report**. **Jump to latest** appears when you have scrolled up (Alt+End).
 - **Links** in the conversation are underlined. A click opens a web page in your browser, and a file or folder of the project the same way as in
   [Files](#files): programs and scripts are never run, only shown in their folder. Point at a link to see where it really goes, right-click it to copy it.
-  This works in **Ask Claude** too. A page such as `http://localhost:3000` only opens while the agent's web server runs.
+  This works in **Quick chat** too. A page such as `http://localhost:3000` only opens while the agent's web server runs.
 - **The message field** at the bottom (Ctrl+M). Enter sends, Ctrl+Enter starts a new line. A working agent gets your message right away and keeps working,
   a paused or finished one starts again. What you typed but didn't send stays there.
 
@@ -266,7 +272,7 @@ An agent's conversation can be in the Claude app too: on this PC, on your phone 
 
 - Press **CLAUDE APP** in the open agent, or choose **Claude app** in its menu, then **Use it in the Claude app too**. In the app, look under **Code** for the
   agent's name. **Open it at claude.ai** opens it in the browser.
-- **Ask Claude** has the button too.
+- **Quick chat** has the button too.
 - When the agent asks you something, you can answer on either side.
 - It works while SwarmDeck is open, the PC is awake and the agent isn't paused or put to sleep. After a restart the agent is there again by itself, unless it was
   paused in the middle of its work: then it waits for **Resume**.
@@ -318,20 +324,24 @@ At the bottom are the folder, what the work would cost at API prices, and how fu
 
 ## The windows
 **Getting started** opens by itself at the first start, and later with **Help > Getting started...**. **NEXT** (Enter) and **BACK** go through its pages, a
-click on a name at the top opens that page, and **SKIP** (Esc) closes it.
+click on a name at the top opens that page, and **SKIP** (Esc) closes it. **LOOK AT THE DEMO** opens a second window with made-up agents.
 - **WELCOME**: what SwarmDeck does, and the folder your projects go to.
 - **YOUR PC**: whether Claude Code, your Claude account, Git, Node.js and the GitHub CLI are ready. **GET IT** opens the download page, **SIGN IN** signs in
   to Claude, and **CHECK AGAIN** looks once more. An amber dot next to the name means that agents can't start yet.
 - **THE CARDS**: click a status to see what a card looks like then. Point at the buttons of that card to read what they do.
 - **PERMISSIONS**: when new agents ask you, about commands and about questions. See [Permissions](#permissions).
-- **START**: choose a color theme, then **New agent**, **Import a project** or **Ask Claude**. **LOOK AROUND FIRST** closes the window.
+- **START**: choose a color theme, then **New agent**, **Import a project** or **Quick chat**. **LOOK AROUND FIRST** closes the window.
 
 **New agent** (Ctrl+N)
 - **What should it make?** is the first task. The more you say, the better.
 - **Name** is optional; without one, the first words of the task are used.
 - **Commands**, **Questions**, **Model**, **Effort** and **Use the web without asking** can be changed later on the card. Your choices are kept for the next agent.
-- **Label** decides the folder. With **Game** you can tick **Make it ready for Steam**: the agent then uses Three.js, Electron and steamworks.js, and
-  keeps lists of licenses and of what AI made.
+- **Label** decides the folder. With **Game** there are three more choices:
+  - **Art style**: **Surprise me** picks three styles at random, and the agent takes the one that suits the game best, so your games don't all look the same. Or choose one, such as
+    Pixel art, Clay or Comic book. **As I describe it** adds nothing. If you describe a look in your task, yours counts.
+  - **Made with**: the library or engine, such as PixiJS and Phaser for 2D or Three.js and Babylon.js for 3D. Normally the agent decides.
+  - **Make it ready for Steam**: the agent packages the game for Steam, and keeps lists of licenses and of what AI made.
+  - Your choices are added to the first message. The agent writes the look it decided on into `ART.md` in the project.
 - **Folder** shows where the project goes. **Change** lets you choose another one. Two agents can't share a folder.
 - **Start agent** starts it right away.
 
@@ -341,8 +351,8 @@ click on a name at the top opens that page, and **SKIP** (Esc) closes it.
 - **First task for the agent** is filled in: it reads the project and tells you about it, without changing anything. Write something else if you like.
 - **IMPORT AND START AGENT**. If the project has Claude settings that could start programs on your PC, SwarmDeck warns you first; **START ANYWAY** goes on.
 
-**Ask Claude** (Ctrl+Q)
-- For quick questions that have nothing to do with your projects. It can search the web, but it can't see or change your files or your agents.
+**Quick chat** (Ctrl+Q)
+- For quick questions to Claude that have nothing to do with your projects. It can search the web, but it can't see or change your files or your agents.
 - You can close it while Claude answers (Esc, **CLOSE**, or a click next to it). A sign at the top says when the answer is there.
 - **EARLIER** has your last ten chats, **NEW CHAT** starts an empty one. **MODEL** and **EFFORT** start at Sonnet and Low, and your choice is kept.
 
@@ -359,7 +369,12 @@ start on it when a slot is free.
 
 **Keyboard shortcuts** (F1): see [Keyboard shortcuts](#keyboard-shortcuts).
 
+**Report an answer** (**Report** next to an answer when you point at it, or **Help > Report an AI answer...**)
+- For answers that are harmful, offensive or illegal. **OPEN THE PAGE** opens a form for the maker of SwarmDeck in your browser. You need a GitHub account for it.
+- That page is public, so leave out everything private. SwarmDeck sends nothing by itself; **COPY THE ANSWER** copies it, so you can paste it there.
+
 **Updates** (**Help > Look for updates...**)
+- This is for `SwarmDeck.exe` from the download page. The app from the Microsoft Store is updated by the Store.
 - SwarmDeck looks for a newer version when it starts, and once a day after that. It only tells you; it never changes itself.
 - When there is one, the window says what is new and what to do. **DOWNLOAD** opens its page on GitHub, and **SHOW MY FILE** opens the folder with the
   `SwarmDeck.exe` you are using, so you can replace it.
@@ -423,7 +438,7 @@ F1 lists them all. Click one there and press other keys to change it; Backspace 
 |---|---|
 | Ctrl+N | New agent |
 | Ctrl+I | Import a project |
-| Ctrl+Q | Ask Claude a quick question |
+| Ctrl+Q | Open a quick chat |
 | Ctrl+F | Find an agent |
 | F1 | Show these shortcuts |
 
@@ -526,6 +541,8 @@ SwarmDeck shows this when you point at a model or an effort level. It follows An
 - **A long conversation** fills its memory (CONTEXT). Claude Code shortens it by itself, so you don't have to do anything.
 - **The window** opens with the size and place it had when you closed it.
 - **Your settings and the list of agents** are in `%LOCALAPPDATA%\SwarmDeck`; the projects are in their own folders.
+- **The app from the Microsoft Store** has them in the folder `.swarmdeck` in your user folder instead, and Windows leaves that alone when you uninstall the app. At its first start
+  it takes over the agents and settings of your `SwarmDeck.exe`. From then on, use only one of the two.
 
 ## Let an agent explain SwarmDeck
 Agents can't see your screen, and SwarmDeck doesn't tell them what its buttons do. An agent that should help you with SwarmDeck needs two files in its folder:
@@ -539,5 +556,5 @@ Agents can't see your screen, and SwarmDeck doesn't tell them what its buttons d
 4. Press **IMPORT AND START AGENT**, then ask your questions in its message field.
 
 - **It should see your screen?** Press Windows+Shift+S, save the picture in the helper's folder, and tell it the name of the file.
-- **Ask Claude** can't do this job: it never sees files.
+- **Quick chat** can't do this job: it never sees files.
 - After an update of SwarmDeck, replace the two files, so the helper knows the new buttons.

@@ -59,14 +59,13 @@ If you're not sure, leave it as it is: agents then ask before most commands, and
 **6. Start your first agent.**
 Press **New agent** (Ctrl+N), write what it should make, and press **Start agent**. The more you say, the better.
 
-![The window for a new agent, with a task, a name, and choices for commands, questions, model, effort and label](pictures/newagent.png)
+![The window for a new agent, with a task, a name, and choices for commands, questions, art style, library, model, effort and label](pictures/newagent.png)
 
 - Its card turns **green**: it's working. Click the card to read along or to write to it.
 - **Amber**: it has a question or wants permission. Answer on the card.
 - When it's done, press **PLAY**. To change something, click the card and tell it.
 
-That's all. To look around first without using your plan, press the Windows key and R, and enter the path of the file with `--demo` after it, for example
-`"C:\Users\you\Documents\SwarmDeck\SwarmDeck.exe" --demo`. It shows made-up agents, like the ones in these pictures.
+That's all. To look around first without using your plan, choose **Help > Look at the demo**. It opens a second window with made-up agents, like the ones in these pictures.
 
 ## What it can do
 **Follow many agents**
@@ -85,7 +84,8 @@ That's all. To look around first without using your plan, press the Windows key 
 
 **More than a list**
 - **Play** starts what an agent built.
-- **Ask Claude** (Ctrl+Q) is a chat for quick questions, apart from your projects.
+- **Games that don't all look the same**: pick an **Art style** for a new game, such as pixel art, watercolor or clay, or let SwarmDeck surprise you. **Made with** sets the library or engine.
+- **Quick chat** (Ctrl+Q) is for questions to Claude that have nothing to do with your projects.
 - **Claude app**: go on with the same conversation on your phone or at claude.ai.
 - **GitHub**: import a project, and pull, push or publish with a button.
 - Shortcuts for nearly everything (F1), five color themes, and a zoom (Ctrl and + or -).
