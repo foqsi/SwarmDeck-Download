@@ -2,7 +2,7 @@
 
 **A Windows program that runs many Claude agents at once, and shows you on one screen what each of them is doing.**
 
-![The dashboard: eight agents as cards. Three wait for an answer, two are working, and one each is done, paused and stopped by an error](pictures/dashboard.png)
+![The dashboard: eight agents as cards, some with a picture of their game. Three wait for an answer, two are working, and one each is done, paused and stopped by an error](pictures/dashboard.png)
 
 **[Download the newest SwarmDeck.exe](https://github.com/foqsi/SwarmDeck-Download/releases/latest)** · [Set it up](#set-it-up) · [What it can do](#what-it-can-do) · [The guide](GUIDE.md) · [Help](#if-something-doesnt-work) · [Privacy](PRIVACY.md)
 
@@ -73,6 +73,10 @@ That's all. To look around first without using your plan, choose **Help > Look a
 - A tree of all your files, and the conversation of every agent with links you can click.
 - A flash or a sound when an agent needs you.
 - The limits of your Claude plan at the top.
+- The newest picture of every project on its card.
+- **Search** in all conversations at once (Ctrl+Shift+F).
+- **Select several** and message, pause, label, push or delete them together. Deleted projects go to the Recycle Bin.
+- Every line of a menu explains itself when you rest the mouse on it.
 
 **Stay in control**
 - Every agent has four buttons, on its card, in the table and when you open it:
@@ -81,18 +85,32 @@ That's all. To look around first without using your plan, choose **Help > Look a
   - **MODEL** and **EFFORT**: which Claude works, and how hard it thinks. Point at one to read what it is for.
 - Let an agent run all commands and still answer its questions yourself. Or let it decide everything.
 - **Slots** decide how many work at the same time. **Night mode** lets them work alone until a time you choose. **Cool mode** keeps your PC cooler.
+- **Undo**: you don't like what came out? Go back to before one of your messages, and the files are as they were.
+- **Morning report**: after a night, one page shows what each agent finished, what failed and what needs you.
+- Keep a part of your Claude plan for yourself: choose where agents stop, such as 80% of the week.
 
 **More than a list**
 - **Play** starts what an agent built.
+- **Pictures in messages**: show an agent what you mean. Paste a picture with Ctrl+V.
+- **Saved tasks** for instructions you send often, and **timed tasks** that start by themselves, for example every morning at eight.
 - **Games that don't all look the same**: pick an **Art style** for a new game, such as pixel art, watercolor or clay, or let SwarmDeck surprise you. **Made with** sets the library or engine.
 - **Quick chat** (Ctrl+Q) is for questions to Claude that have nothing to do with your projects.
 - **Claude app**: go on with the same conversation on your phone or at claude.ai.
-- **GitHub**: import a project, and pull, push or publish with a button.
+- **GitHub**: import a project, and pull, push or publish with a button. A project can also get a **public page**, for downloads or as a showcase, while its source stays private.
+- **The same files in every project**: a README, the checklist with what was decided, and for games a description of their look that the agent keeps to.
 - Shortcuts for nearly everything (F1), five color themes, and a zoom (Ctrl and + or -).
 
 **An agent asks something.** Click its amber card to read the conversation, and choose an answer. **Let it decide** leaves this one to the agent, **Always let it decide** all of them.
 
 ![An open agent asks which art style its game should use, with three suggestions to choose from](pictures/question.png)
+
+**After a night.** The morning report shows what every agent did, with buttons to try it, to undo it or to answer.
+
+![The morning report lists the agents that need you first, then errors and finished work, with pictures of the games](pictures/morning.png)
+
+**You don't like it?** Choose a moment, look at what will change, and press **UNDO**. Even that can be taken back.
+
+![The undo window lists two moments to go back to and the files that go back or go away](pictures/undo.png)
 
 **Many at once.** The table shows every agent on one line, here in Daylight, one of the five color themes.
 

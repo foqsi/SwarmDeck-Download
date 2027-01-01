@@ -9,6 +9,8 @@
 | What | Where |
 |---|---|
 | The list of your agents, their settings, and your notes and ratings | `%LOCALAPPDATA%\SwarmDeck`, or `.swarmdeck` in your user folder if SwarmDeck came from the Microsoft Store |
+| Pictures you put into messages, and pictures SwarmDeck takes of the games you start from it, for their cards | In the same folder as the list of your agents. You can switch off the pictures on cards |
+| Older versions of your projects' files, for **Undo** | In the same folder, too. Passwords in `.env` files are left out |
 | Your projects | Their own folders, normally `Documents\SwarmDeck Agents` |
 | The conversations with your agents | Claude Code saves them in `.claude` in your user folder |
 
@@ -18,7 +20,7 @@ SwarmDeck doesn't see or save your passwords. You sign in to Claude and GitHub i
 
 ## What goes to others
 
-- **Anthropic.** Your agents run in Claude Code, a program from Anthropic that you install yourself. It sends your messages, and what an agent reads in your project, to Anthropic with your own Claude account. Anthropic's [privacy policy](https://www.anthropic.com/legal/privacy) covers that, and you choose in your Claude account whether they may use it to improve their models.
+- **Anthropic.** Your agents run in Claude Code, a program from Anthropic that you install yourself. It sends your messages with the pictures in them, and what an agent reads in your project, to Anthropic with your own Claude account. Anthropic's [privacy policy](https://www.anthropic.com/legal/privacy) covers that, and you choose in your Claude account whether they may use it to improve their models.
 - **Websites.** Agents can search the web and open pages. You decide in SwarmDeck whether they have to ask you first.
 - **GitHub.** If you use the GitHub buttons, your projects go to your own GitHub account. The program you download from this page also asks GitHub once a day for the newest version. Nothing about you or your projects is sent with that, and you can switch it off. The app from the Microsoft Store doesn't do this.
 - **Microsoft.** If you got SwarmDeck from the Microsoft Store, Microsoft may show its maker numbers without names, such as how often it was installed or crashed. Microsoft's [privacy statement](https://privacy.microsoft.com/privacystatement) covers that.

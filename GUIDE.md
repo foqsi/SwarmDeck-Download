@@ -10,14 +10,14 @@ Capital letters may differ on screen.
 - [Words and colors](#words-and-colors)
 - [The screen at a glance](#the-screen-at-a-glance)
 - [The menus](#the-menus) and [the signs next to them](#the-signs-next-to-the-menus)
-- [The numbers at the top](#the-numbers-at-the-top)
+- [The numbers at the top](#the-numbers-at-the-top) and [keeping a part of your plan](#your-plan)
 - [The row above the cards](#the-row-above-the-cards)
 - [Files](#files)
-- [A card](#a-card), [the table](#the-table), [the activity log](#the-activity-log) and [sessions in other windows](#open-in-other-windows)
-- [An open agent](#an-open-agent) and [the Claude app](#the-claude-app)
+- [A card](#a-card), [several agents at once](#several-agents-at-once), [the table](#the-table), [the activity log](#the-activity-log) and [sessions in other windows](#open-in-other-windows)
+- [An open agent](#an-open-agent), [undo](#undo) and [the Claude app](#the-claude-app)
 - [When an agent asks you something](#when-an-agent-asks-you-something)
 - [The card menu](#the-card-menu)
-- [The windows](#the-windows): getting started, new agent, import, quick chat, night mode, and more
+- [The windows](#the-windows): getting started, new agent, import, quick chat, night mode, morning report, tasks, search, and more
 - [Permissions](#permissions), [labels](#labels), [GitHub](#github)
 - [Keyboard shortcuts](#keyboard-shortcuts)
 - [Models and effort](#models-and-effort)
@@ -29,7 +29,7 @@ Capital letters may differ on screen.
 | I want to | Do this |
 |---|---|
 | start a project | **File > New agent...** (Ctrl+N), describe it, press **Start agent** |
-| give a game another look | choose an **Art style** in the New agent window. For a game you already have, tell its agent: "Give the game a new art style: watercolor. Keep how it plays." |
+| give a game another look | choose an **Art style** in the New agent window. For a game you already have, tell its agent: "Give the game a new art style: watercolor. Keep how it plays." It writes that into `ART.md` and keeps to it |
 | work on something I already have | **File > Import project...** (Ctrl+I): a GitHub link or a folder on this PC |
 | ask something that isn't about a project | **File > Quick chat...** (Ctrl+Q) |
 | see what an agent wrote | click its card; its conversation opens on the right |
@@ -38,6 +38,11 @@ Capital letters may differ on screen.
 | go on with a chat in the Claude app or on my phone | **CLAUDE APP** in the open agent, then **Use it in the Claude app too** |
 | open a link an agent sent me | click it in the conversation. Right-click copies it |
 | try what was built | **PLAY** on the card (F5 for the open agent) |
+| take back what an agent did | point at your message in the conversation and press **Go back to before this**, or right-click the card and choose **Undo its work...** (Alt+U) |
+| show an agent what I mean | take a picture with Windows+Shift+S, click the message field, press Ctrl+V. **+** next to the field adds a picture from a file |
+| send the same instruction often | save it under **Agents > Saved and timed tasks...** (Ctrl+Shift+J), then right-click a card and choose **Saved tasks** |
+| have something done at a certain time | right-click the card, **Send a task later...** |
+| find something somebody wrote | **Edit > Search all conversations...** (Ctrl+Shift+F) |
 | close the games I started | **File > Close games** (Ctrl+Shift+X) |
 | stop an agent for a while, then go on | the pause button on the card, later the green button in the same place (F6) |
 | break off what it is doing now | the red stop button on the card (F7). It then waits for your message |
@@ -49,14 +54,20 @@ Capital letters may differ on screen.
 | see a plan before it starts | click **QUESTIONS** on the card and choose **Plan first** |
 | take a permission back | **Permissions > Make every agent ask again**, or click **Allow web** there again |
 | let agents work at night | **Permissions > Night mode...** (Ctrl+Shift+N) |
+| see what they did at night | click **MORNING REPORT** at the top, or **Agents > Morning report...** (Ctrl+Shift+B) |
+| keep a part of my plan for myself | click **WEEKLY LIMIT** or **5-HOUR LIMIT** at the top and choose where agents stop, such as 80% |
 | use less of my plan | a smaller **MODEL** or lower **EFFORT** on the card, or fewer **Slots** in the **Agents** menu |
 | keep my PC and my room cooler | **Agents > Cool mode** (Ctrl+Shift+K), and **Limit** below it |
-| tell several agents the same | **Agents > Message all...** (Ctrl+Shift+M) |
+| tell several agents the same | **Agents > Message all...** (Ctrl+Shift+M), or select them first and press **MESSAGE** |
+| do something with several agents | tick the box at the top left of each card, or Ctrl+click the cards. Then use the buttons above the cards. See [Several agents at once](#several-agents-at-once) |
+| delete several projects | select them, press **DELETE** above the cards (Del), check the list and type `DELETE`. They go to the Recycle Bin |
+| know what a line in a menu does | rest the mouse on it: the explanation appears next to the menu |
 | find an agent | the search field above the cards (Ctrl+F) |
 | see only one kind of project | **LABEL: ALL** above the cards. **View > Sort by > Label** groups them instead |
 | see only what needs me | click **NEED YOU** at the top; click it again to see all |
 | find a project's files | the folder button on its card, or **FILES** above the cards |
 | put a project on GitHub | **PUSH** on its card. The first time it asks for a name and who may see it |
+| show a project to everybody, or offer it for download | right-click its card, **GitHub > Make a public page...** See [A public page](#a-public-page) |
 | rename, rate, pin, remove or delete | right-click the card |
 | put my pinned agents in order | drag a pinned card to another place. It lifts up and follows the mouse |
 | make everything bigger or smaller | Ctrl and **+** or **-**. Alt+0 goes back to the normal size |
@@ -97,6 +108,8 @@ From top to bottom:
 Drag the edge between two parts to change their width. SwarmDeck remembers its size, its place and how you set it up.
 
 ## The menus
+Rest the mouse on a line of any menu to read what it does, or why it is gray.
+
 **File**
 
 | Item | Shortcut | What it does |
@@ -111,6 +124,9 @@ Drag the edge between two parts to change their width. SwarmDeck remembers its s
 | Item | Shortcut | What it does |
 |---|---|---|
 | Find an agent | Ctrl+F | goes to the search field |
+| Search all conversations... | Ctrl+Shift+F | finds messages you or an agent wrote. See [Search](#the-windows) |
+| Select all agents | Ctrl+A | selects every agent in the list. See [Several agents at once](#several-agents-at-once) |
+| Select none | Esc | nothing is selected any more |
 | Model for every agent | | Opus, Sonnet, Haiku or Fable, also for agents you create later |
 | Effort for every agent | | Low, Medium, High, Very high or Max, also for agents you create later |
 | Alerts | Ctrl+Shift+S | what happens when an agent needs you, finishes or fails while you're in another window: Off, Flash the taskbar button, or Flash and play a sound |
@@ -124,6 +140,7 @@ Drag the edge between two parts to change their width. SwarmDeck remembers its s
 | Activity log | Ctrl+H | what every agent did last, at the bottom |
 | Cards, Table | Ctrl+T switches | a card for every agent, or every agent on one line |
 | Sort by | Ctrl+Shift+O: next | Order added, Name, Status, Progress, Last active, API value or Label. Pinned agents stay on top, in your own order once you have arranged them |
+| Pictures on the cards | | the newest picture of each project on its card. Switched off, SwarmDeck doesn't take any either |
 | Color theme | Ctrl+Shift+T: next | Cockpit, Phosphor, Synthwave, Blueprint or Daylight |
 | Zoom in, Zoom out | Ctrl+Plus, Ctrl+Minus | everything bigger or smaller, from 70% to 200%. In a small window it stops earlier, so that everything still fits |
 | Normal size | Alt+0 | back to 100% |
@@ -134,11 +151,14 @@ Drag the edge between two parts to change their width. SwarmDeck remembers its s
 |---|---|---|
 | Next request | Ctrl+J | opens the next agent that waits for you |
 | Message all... | Ctrl+Shift+M | sends one message to several agents |
+| Saved and timed tasks... | Ctrl+Shift+J | instructions you send often, and ones that are sent at a time you choose. See [Tasks](#the-windows) |
+| Morning report... | Ctrl+Shift+B | what each agent did last night. See [Morning report](#the-windows) |
 | Pause all | Ctrl+Shift+P | stops every agent |
 | Resume all | Ctrl+Shift+R | continues the agents that were stopped in the middle of their work or by an error, as slots become free. Finished ones stay as they are |
 | Slots, − and + | Ctrl+Page down, Ctrl+Page up | how many waiting agents may work at the same time, 1 to 32. Agents you start yourself don't wait for a slot |
 | Cool mode | Ctrl+Shift+K | all agents together use only a part of your processor, so it makes less heat. They need longer for it. While it's on, the top right shows **COOL MODE** with the limit; click that to switch it off |
 | Limit, − and + | | how much of the processor that is, 10% to 90%. It counts at once, also for agents that are working. Below it you see how much they use now |
+| Week: stop at, 5 hours: stop at | | keeps a part of your Claude plan free for you. See [Your plan](#your-plan) |
 
 **Permissions** (explained under [Permissions](#permissions))
 
@@ -170,6 +190,8 @@ They appear only while they matter. In a narrow window the less important ones a
 - **ALL COMMANDS ALLOWED** or **COMMANDS ALLOWED: 3**, amber: agents that run commands without asking. Click to make them ask again.
 - **NIGHT MODE UNTIL 09:00**: click to end night mode.
 - **COOL MODE 50%**: all agents together use at most that much of your processor. Click to switch it off. It is amber when the limit doesn't work on this PC.
+- **PLAN LIMIT REACHED**, amber: agents wait, because the limit you set for your plan is reached. Click to change it. See [Your plan](#your-plan).
+- **MORNING REPORT**: a night is over and you haven't looked at the report yet. Click to open it.
 - **VERSION 1.3 IS OUT**: there is a newer SwarmDeck. Click to see what is new and how to get it. The app from the Microsoft Store doesn't show it.
 
 ## The numbers at the top
@@ -177,15 +199,26 @@ They appear only while they matter. In a narrow window the less important ones a
 - **API VALUE**: what the work of all agents would cost at API prices. It is an estimate, not a bill.
 - The time and date.
 - **WEEKLY LIMIT** and **5-HOUR LIMIT**: how much of your Claude plan is used, and when it starts again. "--" means that no agent has worked in this period yet.
+  Click one to choose where agents stop; a small line then marks that place.
 
 In a narrow window, the ones on the right are left out one by one; the 5-hour limit stays longest.
 A box with **Setup needed** appears below when Claude Code can't be found on this PC.
+
+### Your plan
+Agents use the same Claude plan as you do. So that they don't use up all of it, choose where they stop: click **WEEKLY LIMIT** or **5-HOUR LIMIT** at the top, or open the
+**Agents** menu.
+
+- **Week: stop at** and **5 hours: stop at** go from 5% to 95%. **Off** is the standard.
+- When that much is used, agents stop and wait. They go on by themselves when the limit resets, or when you raise it.
+- If you write to an agent or press **START NOW**, it answers anyway. Quick chats are never stopped.
+- The numbers come from Claude while agents work, so it can get a little more than you chose.
 
 ## The row above the cards
 From left to right:
 
 - **FILES** shows or hides the file tree (Ctrl+B).
 - **ALL, NOT PLAYED, PLAYED, NEEDS WORK** show only some projects, and "2/3 played" counts them. They appear once there is something to play.
+  While agents are selected, the buttons for [several agents](#several-agents-at-once) are here instead.
 - **Find an agent** searches names, labels, folders and what agents are doing (Ctrl+F).
 - **LABEL: ALL** shows only one kind of project (Ctrl+Shift+L: the next one).
 - **SORT: ...** is the order of the agents.
@@ -212,10 +245,13 @@ In a narrow window sort, label and search are left out, in that order. **Ctrl+0*
 Click a card to open the agent. Right-click it for [its menu](#the-card-menu). From top to bottom:
 
 - **Top line**: a light in the color of the status, the number of the card (Ctrl+1 to 9 opens it), a pin if you pinned it, the name and the status.
+  Point at the card and a box appears in place of the number. Tick it to [select](#several-agents-at-once) the agent.
 - **What it is doing now**, and on the right the GitHub buttons: **PUSH** uploads, **PULL** gets the newest version, and the arrow leaving a box opens
   the project's GitHub page. A number says how much is waiting. See [GitHub](#github).
 - **The label** and the folder the project is in. Click it to change the label.
 - **Signs**, if there are any: PLAYED, UPDATED SINCE YOU PLAYED, NOT PLAYED, your rating (LOVE IT, OK, NEEDS WORK), IN CLAUDE APP, and NIGHT 09:00 for night mode.
+- **The newest picture** of the project, if there is one. Point at it to see it bigger, click it to open it. Agents save pictures when they test their work, in the
+  folder `shots`, and SwarmDeck takes one of a game's window now and then while you play. **View > Pictures on the cards** switches them off.
 - **Your note**, and the end of its last message.
 - **CONTEXT**: how full the memory of the conversation is. **API VALUE**: what its work would cost at API prices. **ACTIVE**: when it last did something.
   **LAST HOUR**: how busy it was.
@@ -237,6 +273,30 @@ Click a card to open the agent. Right-click it for [its menu](#the-card-menu). F
   - **...** opens the menu.
 
 A card that asks for something turns amber and shows the request instead. See [When an agent asks you something](#when-an-agent-asks-you-something).
+
+## Several agents at once
+Select agents to do something with all of them. It works with cards and in the table.
+
+**Selecting**
+- Point at a card and tick the **box** at its top left, or hold **Ctrl** and click the card. Once one is selected, every card shows its box.
+- Hold **Shift** and click another card to select everything in between.
+- **Ctrl+A** selects every agent in the list. Choose a label or search for something first to get only those.
+- **Esc** or **NONE** selects nothing any more. A normal click still opens an agent, and the selection stays.
+
+**The buttons above the cards**
+- **3 SELECTED**: point at it to read the names. It also tells you if some of them are not in the list now, for example because of a search.
+- **ALL**, **NONE**, **MESSAGE**, **PAUSE**, **RESUME** and **DELETE** (Del). In a narrow window some are left out. They are all in the menu, too.
+- **MORE**, or a right-click on one of the selected cards, opens a menu for all of them: **Message...**, **Saved tasks**, **Pause**, **Resume**, **Stop current task**,
+  **Pin to top**, **Unpin**, **Mark as played**, **Mark as not played**, **My rating**, **Label**, **Commands**, **Questions**, **Model**, **Effort**,
+  **GitHub** (Pull, Push and Check for updates), **Select none**, **Remove from dashboard...** and **Delete projects and files...**
+  A number such as **Pause (2)** says for how many of them it counts.
+- **Push** uploads only what is already saved in a project's history. If a project has changed files, use **PUSH** on its card, so you see what goes out.
+
+**Removing and deleting several**
+- **Remove from dashboard...** takes the agents away, their files stay. **Delete projects and files...** moves the whole project folders to the Recycle Bin.
+- A window lists all of them first. Some may stay, with the reason in amber: an agent that is working, or a project outside SwarmDeck's own folder.
+  **PAUSE THEM** pauses the ones that are working, so they can go, too.
+- To delete, type `DELETE` and press **MOVE 3 TO RECYCLE BIN**.
 
 ## The table
 **View > Table** (Ctrl+T) shows every agent on one line, with the same information and buttons as the cards:
@@ -260,12 +320,30 @@ Click a card, or press Ctrl+1 to 9, and the agent opens on the right. Alt+Down a
 - **COMMANDS, QUESTIONS, MODEL, EFFORT** and the same numbers as on the card, then your note.
 - **The checklist**, such as "3 of 5 done · next: ...". Click it to show or hide the whole list (Ctrl+G).
 - **The conversation.** What the agent did in between is folded into lines such as "12 steps"; click one to see the steps, and a step to see its details.
-  Point at a message for **Copy**, and at an answer for **Report**. **Jump to latest** appears when you have scrolled up (Alt+End).
+  Point at a message for **Copy**, at one of yours for **Go back to before this** (see [Undo](#undo)), and at an answer for **Report**. **Jump to latest** appears when you have scrolled up (Alt+End).
 - **Links** in the conversation are underlined. A click opens a web page in your browser, and a file or folder of the project the same way as in
   [Files](#files): programs and scripts are never run, only shown in their folder. Point at a link to see where it really goes, right-click it to copy it.
   This works in **Quick chat** too. A page such as `http://localhost:3000` only opens while the agent's web server runs.
 - **The message field** at the bottom (Ctrl+M). Enter sends, Ctrl+Enter starts a new line. A working agent gets your message right away and keeps working,
   a paused or finished one starts again. What you typed but didn't send stays there.
+- **Pictures** in a message: paste one with Ctrl+V, or press **+** next to the field and choose **Add a picture...** Windows+Shift+S takes a picture of a part of your screen.
+  They are shown above the field until you send them; the **x** takes one out again. A message can have 10.
+- **+** also has your **Saved tasks**, **Save this text as a task...** and **Send this text later...**
+
+## Undo
+SwarmDeck saves the files of a project each time you send its agent a message. If you don't like what came out of it, go back:
+
+1. Point at your message in the conversation and press **Go back to before this**. Or choose **Undo its work...** in the card menu (Alt+U) and pick the moment.
+2. The window lists the files that would change: **goes back** to the older version, **returns** because it was deleted since, or **goes away** because it is new.
+3. Press **UNDO**. If the agent is working, press **PAUSE IT FIRST** before that.
+
+- **You can take it back.** The files of now are saved first and appear in the same list as "Before you went back to: ...".
+- The agent is told about it with your next message, so it doesn't work on with files that are gone.
+- If there is a packaged build, it stays the newer one. **Then let the agent make the finished build again** solves that.
+- **What undo doesn't touch**: saved games and everything else the project's `.gitignore` names, passwords in `.env` files, downloaded packages, builds, files over 50 MB, and
+  files outside the project's folder. What is already on GitHub or online stays there, too.
+- It needs Git. The last 40 moments are kept for each agent, on your PC. Very big projects can't be saved; the window then says so.
+- Undo is for what an agent did since version 1.9. There is nothing to go back to from before that.
 
 ## The Claude app
 An agent's conversation can be in the Claude app too: on this PC, on your phone and at claude.ai. Both sides show the same, and you can write on either.
@@ -308,7 +386,11 @@ Right-click a card, press **...** on it, or press **MORE** in the open agent (Ct
 - **Label**: Automatic, a usual one, or your own
 - **Add a note...** or **Edit note...**: only you see it, the agent doesn't
 - **Ask for a change...**: sends a message
+- **Saved tasks**: sends one of them right away. **Send a task later...**: at a time you choose
+- **Undo its work...**: see [Undo](#undo)
 - **Resume**, **Start now**, **Pause** or **Put to sleep**, whichever fits, and **Stop current task**
+- **Select** or **Take out of the selection** (Ctrl+click): see [Several agents at once](#several-agents-at-once). A right-click on one of several selected cards opens
+  the menu for all of them instead
 - **Pin to top**, **Unpin**, and for pinned agents **Move earlier** and **Move later**. You can also drag a pinned card, or its line in the table, to another
   place among the pinned ones: it lifts up and follows the mouse, the others make room, and cards it can't trade places with fade. Esc cancels. Agents that need you are above the pinned ones until you answer, then they go back to their place.
 - **Commands**, **Questions**, **Model**, **Effort**: the same as on the card
@@ -359,12 +441,28 @@ click on a name at the top opens that page, and **SKIP** (Esc) closes it. **LOOK
 **Night mode** (Ctrl+Shift+N)
 - Agents work alone until the hour you choose. They run commands without asking, answer their own questions, try again after errors and wait for plan limits.
 - Edits outside their folder and commands that Claude marks as dangerous are declined. So is the web, unless you allowed it before.
-- New work stops at 85% of your weekly limit.
+- New work stops at 85% of your weekly limit, or at the limit [you chose](#your-plan).
 - **Also resume agents that were stopped in the middle of their work** starts those too.
-- At the end, or when you click the sign at the top, agents ask you again.
+- At the end, or when you click the sign at the top, agents ask you again, and the morning report is ready.
 - Leave SwarmDeck open and the PC on. SwarmDeck keeps the PC awake while agents work.
 
-**Message several agents** (Ctrl+Shift+M): to the **Agents working now**, or to **All agents in the current list**, which means the ones you see. The others
+**Morning report** (Ctrl+Shift+B)
+- Lists every agent that worked in the last night, first the ones that need you, then the ones that failed, then the finished ones.
+- For each one: what it finished from its checklist, what went wrong, its last message and the newest picture.
+- **ANSWER** or **OPEN** opens the agent, **PLAY** starts what it built, **UNDO** shows what it changed in that night and can take it back.
+- **LAST 24 HOURS** shows the same for the last day, also without night mode.
+
+**Tasks** (Ctrl+Shift+J)
+- **SAVED TASKS**: instructions you send often. Some are there already; change or delete them as you like. **SEND TO...** sends one to the agents you tick. Working agents get it
+  right away, the others start on it when a slot is free.
+- **AT A SET TIME**: **NEW TIMED TASK** asks for the agent, the day, the time and what it should do: once, every day, Monday to Friday or every week.
+- SwarmDeck has to be open and the PC on. A task that was missed is sent at the next start. If the agent is busy, it finishes that first.
+
+**Search** (Ctrl+Shift+F)
+- Finds messages with all of your words in the conversations of all your agents, also old ones that are no longer shown. Capital letters don't matter.
+- Click one to read all of it. **GO TO THIS MESSAGE** opens the agent at that place.
+
+**Message several agents** (Ctrl+Shift+M): to **The selected agents**, if you selected some, to the **Agents working now**, or to **All agents in the current list**, which means the ones you see. The others
 start on it when a slot is free.
 
 **Keyboard shortcuts** (F1): see [Keyboard shortcuts](#keyboard-shortcuts).
@@ -425,9 +523,29 @@ SwarmDeck uses the PC's own `git` and the GitHub CLI (`gh`), signed in as you. I
 - Before every upload, files that look like passwords or keys and files over GitHub's size limit are pointed out.
   `.env` files, `node_modules` and builds are left out.
 - **GitHub** in the card menu has the rest: **Publish to GitHub...**, **Commit changes...** (saves them only on this PC), **Pull**, **Push**, **Check for updates**,
-  **Open on GitHub**, **Copy link**, **Invite someone...**, **Release a playable build...** (uploads the newest packaged build as a zip file) and
-  **Sign in to GitHub**.
+  **Open on GitHub**, **Copy link**, **Invite someone...**, **Release a playable build...** (uploads the newest packaged build) and **Sign in to GitHub**.
+- A **packaged build** is what the agent makes for others. SwarmDeck looks for it in the project's folders `dist` and `release`: the unpacked build of an Electron app, which it
+  uploads as a zip file, or else the newest single file, such as a `.zip` or `.exe`.
 - The numbers are checked after an agent finishes, and every ten minutes for all projects.
+
+### A public page
+Your project can stay private and still have a page that everybody can see. The page is a repository of its own. It gets what is in the folder `public-page` of your project,
+and nothing else: your source code and its history are never on it.
+
+1. Right-click the card and choose **GitHub > Make a public page...**
+2. Choose what it is for. **Releases**: people download the finished program there. **Showcase**: a description and pictures, nothing to download.
+3. Press **LET THE AGENT WRITE IT**. The agent writes the text and takes pictures of the project, in the folder `public-page`.
+4. When it's done, choose **Make a public page...** again. **LOOK AT IT** opens the folder. **PUT IT ONLINE FOR EVERYONE** does what it says.
+
+From then on, the same menu has:
+
+- **Push to public page...**: shows what has changed in the folder and puts it online. To change the page, tell the agent what should be different, then push.
+- **Release a build there...**: offers the newest packaged build for download, with a version and notes.
+- **Open public page** and **Copy its link**.
+- **Forget public page**: SwarmDeck no longer offers to push to it. The page stays online until you delete it on GitHub.
+  Making a page with the same name later finds it again.
+
+Your email address isn't on the page: uploads carry GitHub's no-reply address.
 
 ## Keyboard shortcuts
 F1 lists them all. Click one there and press other keys to change it; Backspace removes it, **RESET** brings the old one back. These are the standard ones:
@@ -440,6 +558,7 @@ F1 lists them all. Click one there and press other keys to change it; Backspace 
 | Ctrl+I | Import a project |
 | Ctrl+Q | Open a quick chat |
 | Ctrl+F | Find an agent |
+| Ctrl+Shift+F | Search all conversations |
 | F1 | Show these shortcuts |
 
 **Move around**
@@ -474,6 +593,7 @@ F1 lists them all. Click one there and press other keys to change it; Backspace 
 | F2 | Rename |
 | Ctrl+O | Open its folder |
 | Ctrl+G | Show or hide its checklist |
+| Alt+U | Undo its work |
 | Ctrl+Shift+U | Push to GitHub |
 | Ctrl+Shift+D | Pull from GitHub |
 | Ctrl+Shift+G | Open its GitHub page |
@@ -484,12 +604,14 @@ F1 lists them all. Click one there and press other keys to change it; Backspace 
 | Shortcut | What it does |
 |---|---|
 | Ctrl+Shift+M | Message several agents |
+| Ctrl+Shift+J | Saved and timed tasks |
 | Ctrl+Shift+P | Pause all |
 | Ctrl+Shift+R | Resume all |
 | Ctrl+Shift+X | Close all games you started |
 | Ctrl+Shift+C | Allow all commands, or take it back |
 | Ctrl+Shift+W | Allow the web for every agent, or take it back |
 | Ctrl+Shift+N | Night mode on or off |
+| Ctrl+Shift+B | Morning report |
 | Ctrl+Shift+K | Cool mode on or off |
 | Ctrl+Page up | One more slot |
 | Ctrl+Page down | One slot fewer |
@@ -510,7 +632,8 @@ F1 lists them all. Click one there and press other keys to change it; Backspace 
 | Ctrl+Plus, Ctrl+Minus | Everything bigger or smaller |
 | Alt+0 | Normal size |
 
-Always the same: Esc closes what is open, Enter sends, Ctrl+Enter starts a new line, and a click with the right mouse button (or the Menu key) opens a card's menu.
+Always the same: Ctrl+A selects all agents, Ctrl+click and Shift+click select some, Del deletes the selected ones or the open one after asking you,
+Esc selects none or closes what is open, Enter sends, Ctrl+Enter starts a new line, and a click with the right mouse button (or the Menu key) opens a card's menu.
 Shortcuts with Ctrl or Alt and the F keys also work while you type. The ones for the open agent need an agent that is open.
 
 ## Models and effort
@@ -537,7 +660,11 @@ SwarmDeck shows this when you point at a model or an effort level. It follows An
 - **Closing SwarmDeck** pauses every agent. Afterwards, **Agents > Resume all** continues the ones that were working. Games stay open.
 - **Agents know nothing about SwarmDeck.** They can't see your screen or press its buttons. [One can learn it from this guide](#let-an-agent-explain-swarmdeck).
 - **PLAY** uses a file named `Play.cmd` (or `index.html`) in the project's folder. If it is missing, ask the agent to make one.
-- **The checklist** comes from a file named `PROGRESS.md` in the project's folder.
+- **Every project has the same files**, which agents keep up to date. New projects start with them; in older ones, agents add them when they next change something.
+  - `README.md` says what the project is and how to start and build it, as on GitHub.
+  - `AGENTS.md` has the checklist you see on the card, under **Progress**, and what was decided and why, under **Design decisions**. In older projects the checklist may
+    still be in `PROGRESS.md`; that works too.
+  - `ART.md` is only for games: style, colors, typeface, light, motion and sound. What you say about the look goes there first, then into the game. You can also write in it yourself.
 - **A long conversation** fills its memory (CONTEXT). Claude Code shortens it by itself, so you don't have to do anything.
 - **The window** opens with the size and place it had when you closed it.
 - **Your settings and the list of agents** are in `%LOCALAPPDATA%\SwarmDeck`; the projects are in their own folders.
@@ -555,6 +682,6 @@ Agents can't see your screen, and SwarmDeck doesn't tell them what its buttons d
    tell me so instead of guessing. Don't change anything.*
 4. Press **IMPORT AND START AGENT**, then ask your questions in its message field.
 
-- **It should see your screen?** Press Windows+Shift+S, save the picture in the helper's folder, and tell it the name of the file.
+- **It should see your screen?** Press Windows+Shift+S and mark a part of it, then click the message field and press Ctrl+V.
 - **Quick chat** can't do this job: it never sees files.
 - After an update of SwarmDeck, replace the two files, so the helper knows the new buttons.
