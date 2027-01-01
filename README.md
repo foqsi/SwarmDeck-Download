@@ -85,6 +85,7 @@ That's all. To look around first without using your plan, choose **Help > Look a
   - **MODEL** and **EFFORT**: which Claude works, and how hard it thinks. Point at one to read what it is for.
 - Let an agent run all commands and still answer its questions yourself. Or let it decide everything.
 - **Slots** decide how many work at the same time. **Night mode** lets them work alone until a time you choose. **Cool mode** keeps your PC cooler.
+- **Who tests the games** is up to you. While you use your PC, agents only build and tell you what to try. When you leave, one switch lets them play and test on their own.
 - **Undo**: you don't like what came out? Go back to before one of your messages, and the files are as they were.
 - **Morning report**: after a night, one page shows what each agent finished, what failed and what needs you.
 - Keep a part of your Claude plan for yourself: choose where agents stop, such as 80% of the week.
@@ -97,7 +98,7 @@ That's all. To look around first without using your plan, choose **Help > Look a
 - **Quick chat** (Ctrl+Q) is for questions to Claude that have nothing to do with your projects.
 - **Claude app**: go on with the same conversation on your phone or at claude.ai.
 - **GitHub**: import a project, and pull, push or publish with a button. A project can also get a **public page**, for downloads or as a showcase, while its source stays private.
-- **The same files in every project**: a README, the checklist with what was decided, and for games a description of their look that the agent keeps to.
+- **The same files in every project**: a README, the checklist with what was decided, and for games a precise description of their look that the agent keeps to, and what you said after playing.
 - Shortcuts for nearly everything (F1), five color themes, and a zoom (Ctrl and + or -).
 
 **An agent asks something.** Click its amber card to read the conversation, and choose an answer. **Let it decide** leaves this one to the agent, **Always let it decide** all of them.

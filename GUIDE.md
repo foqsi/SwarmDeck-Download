@@ -58,6 +58,7 @@ Capital letters may differ on screen.
 | keep a part of my plan for myself | click **WEEKLY LIMIT** or **5-HOUR LIMIT** at the top and choose where agents stop, such as 80% |
 | use less of my plan | a smaller **MODEL** or lower **EFFORT** on the card, or fewer **Slots** in the **Agents** menu |
 | keep my PC and my room cooler | **Agents > Cool mode** (Ctrl+Shift+K), and **Limit** below it |
+| let agents test their games while I'm away | **Permissions > Let agents test games** (Ctrl+Shift+E). Switch it off when you're back: then you test. See [Who tests the games](#who-tests-the-games) |
 | tell several agents the same | **Agents > Message all...** (Ctrl+Shift+M), or select them first and press **MESSAGE** |
 | do something with several agents | tick the box at the top left of each card, or Ctrl+click the cards. Then use the buttons above the cards. See [Several agents at once](#several-agents-at-once) |
 | delete several projects | select them, press **DELETE** above the cards (Del), check the list and type `DELETE`. They go to the Recycle Bin |
@@ -169,6 +170,7 @@ Rest the mouse on a line of any menu to read what it does, or why it is gray.
 | Allow web | Ctrl+Shift+W | every agent uses the web without asking, also ones you create later. Click it again to take it back |
 | Every agent asks me | | agents ask you when something is unclear |
 | Every agent decides itself | | agents take what seems best instead of asking, also ones you create later |
+| Let agents test games | Ctrl+Shift+E | on: agents open and play their games to test them. Off, as at first: they only build, and you test. See [Who tests the games](#who-tests-the-games) |
 | Night mode... | Ctrl+Shift+N | agents work alone until a time you choose. While it is on, the item says until when, and a click ends it |
 
 **Help**
@@ -189,6 +191,7 @@ They appear only while they matter. In a narrow window the less important ones a
 - **CLAUDE ANSWERED** or **CLAUDE IS ANSWERING**: your quick chat. Click to open it.
 - **ALL COMMANDS ALLOWED** or **COMMANDS ALLOWED: 3**, amber: agents that run commands without asking. Click to make them ask again.
 - **NIGHT MODE UNTIL 09:00**: click to end night mode.
+- **AGENTS TEST GAMES**: agents may open their games at any time. Click when you want to test them yourself again.
 - **COOL MODE 50%**: all agents together use at most that much of your processor. Click to switch it off. It is amber when the limit doesn't work on this PC.
 - **PLAN LIMIT REACHED**, amber: agents wait, because the limit you set for your plan is reached. Click to change it. See [Your plan](#your-plan).
 - **MORNING REPORT**: a night is over and you haven't looked at the report yet. Click to open it.
@@ -505,6 +508,17 @@ Two choices for every agent, and neither changes the other. An agent can run all
 - Agents are told to stay in their own folder, but an allowed command can reach others. Allow all commands only if you accept that.
 - The **Permissions** menu does the same for every agent at once.
 
+### Who tests the games
+**Permissions > Let agents test games** (Ctrl+Shift+E) is one switch for all agents whose project has the label Game.
+
+- **Off**, as at first: agents don't open their games, not even hidden, and take no screenshots. They build the game and check the code. Then they tell you what to try, and keep a list
+  of it in `AGENTS.md` under **To test**. Tell them what you noticed while playing; they write that down too.
+- **On**, for when you don't use your PC: agents open and play their games, take screenshots, compare them with `ART.md` and fix what they find. They also go through the list of what
+  nobody has tried yet. **AGENTS TEST GAMES** is at the top right while it's on.
+- You can change it at any time. Agents that are working hear about it at once, the others with your next message.
+- It stays as it is until you change it, also after night mode ends and after a restart.
+- It is an instruction to the agents, not a lock. If you ask one in a message to start the game, it does.
+
 ## Labels
 - A label says what a project is: Game, App, Website, Server, Tool, Bot, Library, Mod, Extension, Experiment, Other, or one you type yourself (up to 24 characters).
 - Click the label on a card to change it (Ctrl+L for the open agent). **Automatic** goes by the files in the folder.
@@ -613,6 +627,7 @@ F1 lists them all. Click one there and press other keys to change it; Backspace 
 | Ctrl+Shift+N | Night mode on or off |
 | Ctrl+Shift+B | Morning report |
 | Ctrl+Shift+K | Cool mode on or off |
+| Ctrl+Shift+E | Let agents test games, or leave it to you |
 | Ctrl+Page up | One more slot |
 | Ctrl+Page down | One slot fewer |
 | Ctrl+Shift+S | Alerts: off, flash or sound |
@@ -664,7 +679,9 @@ SwarmDeck shows this when you point at a model or an effort level. It follows An
   - `README.md` says what the project is and how to start and build it, as on GitHub.
   - `AGENTS.md` has the checklist you see on the card, under **Progress**, and what was decided and why, under **Design decisions**. In older projects the checklist may
     still be in `PROGRESS.md`; that works too.
-  - `ART.md` is only for games: style, colors, typeface, light, motion and sound. What you say about the look goes there first, then into the game. You can also write in it yourself.
+  - In a game, `AGENTS.md` also says what the game is and what makes it fun, how to work on it, what nobody has tried yet, which ideas are open, and what you said after playing.
+  - `ART.md` is only for games: your wishes, the style, colors with their codes, typefaces, shapes, light, menus, motion, sound, and what would spoil the look. What you say about the
+    look goes there first, then into the game. Agents add details, but only you change the style. You can also write in it yourself.
 - **A long conversation** fills its memory (CONTEXT). Claude Code shortens it by itself, so you don't have to do anything.
 - **The window** opens with the size and place it had when you closed it.
 - **Your settings and the list of agents** are in `%LOCALAPPDATA%\SwarmDeck`; the projects are in their own folders.
