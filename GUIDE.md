@@ -57,6 +57,7 @@ Capital letters may differ on screen.
 | see what they did at night | click **MORNING REPORT** at the top, or **Agents > Morning report...** (Ctrl+Shift+B) |
 | keep a part of my plan for myself | click **WEEKLY LIMIT** or **5-HOUR LIMIT** at the top and choose where agents stop, such as 80% |
 | use less of my plan | a smaller **MODEL** or lower **EFFORT** on the card, or fewer **Slots** in the **Agents** menu |
+| see what an agent uses of my PC | **CPU**, **GPU** and **RAM** on its card. Rest the mouse on them for more |
 | keep my PC and my room cooler | **Agents > Cool mode** (Ctrl+Shift+K), and **Limit** below it |
 | let agents test their games while I'm away | **Permissions > Let agents test games** (Ctrl+Shift+E). Switch it off when you're back: then you test. See [Who tests the games](#who-tests-the-games) |
 | tell several agents the same | **Agents > Message all...** (Ctrl+Shift+M), or select them first and press **MESSAGE** |
@@ -142,6 +143,7 @@ Rest the mouse on a line of any menu to read what it does, or why it is gray.
 | Cards, Table | Ctrl+T switches | a card for every agent, or every agent on one line |
 | Sort by | Ctrl+Shift+O: next | Order added, Name, Status, Progress, Last active, API value or Label. Pinned agents stay on top, in your own order once you have arranged them |
 | Pictures on the cards | | the newest picture of each project on its card. Switched off, SwarmDeck doesn't take any either |
+| CPU, GPU and RAM | | how much of your PC each agent uses. Switched off, the cards are a little lower and SwarmDeck doesn't measure it |
 | Color theme | Ctrl+Shift+T: next | Cockpit, Phosphor, Synthwave, Blueprint or Daylight |
 | Zoom in, Zoom out | Ctrl+Plus, Ctrl+Minus | everything bigger or smaller, from 70% to 200%. In a small window it stops earlier, so that everything still fits |
 | Normal size | Alt+0 | back to 100% |
@@ -259,6 +261,9 @@ Click a card to open the agent. Right-click it for [its menu](#the-card-menu). F
 - **CONTEXT**: how full the memory of the conversation is. **API VALUE**: what its work would cost at API prices. **ACTIVE**: when it last did something.
   **LAST HOUR**: how busy it was.
 - **The bar** with a number such as 3/5: how much of its own checklist is done.
+- **CPU, GPU, RAM**: how much of your processor, graphics card and memory the agent uses now. The line below each one shows its part of the whole PC.
+  That is Claude itself, every program the agent has started, and its game while you play it with **PLAY**. A game that opens in your browser isn't counted,
+  because your browser is yours. An agent that is paused uses nothing and shows `--`. **View > CPU, GPU and RAM** switches the line off.
 - **COMMANDS, QUESTIONS, MODEL, EFFORT**: click one to change it for this agent. It counts at once, also while the agent works.
   - COMMANDS is what it may do without asking: ASK FIRST, ALLOW ALL or ASK ALWAYS. See [Permissions](#permissions).
   - QUESTIONS is who decides when something is unclear: ASK ME, IT DECIDES or PLAN FIRST. See [Permissions](#permissions).
@@ -303,7 +308,7 @@ Select agents to do something with all of them. It works with cards and in the t
 
 ## The table
 **View > Table** (Ctrl+T) shows every agent on one line, with the same information and buttons as the cards:
-AGENT, LABEL, FOLDER, STATUS, DOING, LAST HOUR, PROGRESS, COMMANDS, QUESTIONS, MODEL, EFFORT, CONTEXT, API VALUE, ACTIVE, GITHUB and the buttons.
+AGENT, LABEL, FOLDER, STATUS, DOING, LAST HOUR, PROGRESS, COMMANDS, QUESTIONS, MODEL, EFFORT, CONTEXT, API VALUE, ACTIVE, CPU, GPU, RAM, GITHUB and the buttons.
 In a narrow window the less important columns are left out. A dot after the name means that you played it: green, or amber if it changed since.
 
 ## The activity log

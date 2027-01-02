@@ -74,6 +74,7 @@ That's all. To look around first without using your plan, choose **Help > Look a
 - A flash or a sound when an agent needs you.
 - The limits of your Claude plan at the top.
 - The newest picture of every project on its card.
+- How much of your processor, graphics card and memory each agent uses.
 - **Search** in all conversations at once (Ctrl+Shift+F).
 - **Select several** and message, pause, label, push or delete them together. Deleted projects go to the Recycle Bin.
 - Every line of a menu explains itself when you rest the mouse on it.
